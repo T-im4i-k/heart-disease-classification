@@ -1,10 +1,12 @@
 # Heart Disease Classification Modeling
 
+![Random Forest Sample Decision Tree](./assets/sample_tree_structure.png)
+
 ## Overview
 
 This project presents a comprehensive machine learning analysis for predicting heart disease based on clinical patient records. The analysis was conducted as part of the **BI-ML1 course at FIT CTU in 2025**.
 
-The dataset contains anonymized medical and demographic information from patients, including vital signs, laboratory results, and clinical assessments. Through systematic model development and evaluation, this project demonstrates the application of supervised learning techniques to a critical healthcare challenge.
+The dataset contains anonymized medical and demographic information from patients, including vital signs, laboratory results, and clinical assessments. Through systematic model development, internal structure analysis, and rigorous evaluation, this project demonstrates the application of supervised learning techniques to a critical healthcare challenge.
 
 ## Dataset
 
@@ -38,7 +40,8 @@ The analysis progresses through several systematic stages:
 3. **Preprocessing Pipeline**: Systematic data preparation including missing value handling, feature scaling, and categorical encoding
 4. **Model Development**: Comparative evaluation of multiple classification algorithms with hyperparameter optimization via cross-validation grid search
 5. **Model Selection**: Selection of the best-performing model based on validation metrics
-6. **Final Evaluation**: Performance assessment on holdout test data to verify generalization capability
+6. **Model Analysis**: Examination of the selected model's internal structure, including base learner depth distribution, permutation feature importance, and decision tree visualization
+7. **Final Evaluation**: Performance assessment on holdout test data to verify generalization capability
 
 ## Usage
 
@@ -70,6 +73,7 @@ The notebook contains all preprocessing steps, model development, hyperparameter
 - [NumPy](https://numpy.org/) - Numerical computing
 - [scikit-learn](https://scikit-learn.org/) - Machine learning models and preprocessing
 - [Plotly](https://plotly.com/python/) - Interactive visualizations
+- [Matplotlib](https://matplotlib.org/) — tree visualizations
 
 **AI Assistance:**
 - ChatGPT-4.1 (OpenAI) - Code suggestions and documentation
